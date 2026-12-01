@@ -12,14 +12,16 @@ This report highlights repositories that may need attention. The stale check use
 
 ### 🏛️ Archived Repositories
 
-> No archived repositories found.
+| # | Repository | Status |
+|---:|---|---|
+| 1 | https://github.com/sarthakagrawal927/kith | Archived |
 
 ### ⚠️ Stale Repositories (8+ years without recorded push)
 
 > No stale repositories found.
 
-**Last updated:** November 26, 2026 at 5:51 AM UTC
-**Last checked:** November 29, 2026 at 4:27 AM UTC
+**Last updated:** December 1, 2026 at 12:52 PM UTC
+**Last checked:** December 1, 2026 at 12:52 PM UTC
 <!-- ARCHIVE-BOT:REPORT:END -->
 
 ## Understanding the Results
