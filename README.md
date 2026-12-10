@@ -12,16 +12,14 @@ This report highlights repositories that may need attention. The stale check use
 
 ### 🏛️ Archived Repositories
 
-| # | Repository | Status |
-|---:|---|---|
-| 1 | https://github.com/OpenASL/Fingerspelling-iOS | Archived |
+> No archived repositories found.
 
 ### ⚠️ Stale Repositories (8+ years without recorded push)
 
 > No stale repositories found.
 
-**Last updated:** December 6, 2026 at 4:44 AM UTC
-**Last checked:** December 8, 2026 at 8:56 AM UTC
+**Last updated:** December 10, 2026 at 12:06 PM UTC
+**Last checked:** December 10, 2026 at 12:06 PM UTC
 <!-- ARCHIVE-BOT:REPORT:END -->
 
 ## Understanding the Results
