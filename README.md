@@ -18,8 +18,14 @@ This report highlights repositories that may need attention. The stale check use
 
 > No stale repositories found.
 
-**Last updated:** December 10, 2026 at 12:06 PM UTC
-**Last checked:** December 17, 2026 at 3:49 AM UTC
+### ‼️ Unavailable Repositories (HTTP 404)
+
+| # | Repository | Result |
+|---:|---|---|
+| 1 | https://github.com/munggo/antenna | Not Found / inaccessible |
+
+**Last updated:** December 19, 2026 at 5:17 PM UTC
+**Last checked:** December 19, 2026 at 5:17 PM UTC
 <!-- ARCHIVE-BOT:REPORT:END -->
 
 ## Understanding the Results
