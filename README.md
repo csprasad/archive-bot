@@ -12,14 +12,25 @@ This report highlights repositories that may need attention. The stale check use
 
 ### 🏛️ Archived Repositories
 
-> No archived repositories found.
+| # | Repository | Status |
+|---:|---|---|
+| 1 | https://github.com/Alfresco/alfresco-ios-app | Archived |
+| 2 | https://github.com/ivan-magda/ios-demo | Archived |
 
 ### ⚠️ Stale Repositories (8+ years without recorded push)
 
 > No stale repositories found.
 
-**Last updated:** December 20, 2026 at 2:44 AM UTC
-**Last checked:** December 20, 2026 at 2:44 AM UTC
+### ‼️ Unavailable Repositories (HTTP 404)
+
+| # | Repository | Result |
+|---:|---|---|
+| 1 | https://github.com/Mattbusel/chain | Not Found / inaccessible |
+| 2 | https://github.com/Mattbusel/ironbook | Not Found / inaccessible |
+| 3 | https://github.com/Mattbusel/minder | Not Found / inaccessible |
+
+**Last updated:** December 22, 2026 at 4:46 AM UTC
+**Last checked:** December 22, 2026 at 4:46 AM UTC
 <!-- ARCHIVE-BOT:REPORT:END -->
 
 ## Understanding the Results
