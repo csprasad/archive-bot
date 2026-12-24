@@ -21,16 +21,8 @@ This report highlights repositories that may need attention. The stale check use
 
 > No stale repositories found.
 
-### ‼️ Unavailable Repositories (HTTP 404)
-
-| # | Repository | Result |
-|---:|---|---|
-| 1 | https://github.com/Mattbusel/chain | Not Found / inaccessible |
-| 2 | https://github.com/Mattbusel/ironbook | Not Found / inaccessible |
-| 3 | https://github.com/Mattbusel/minder | Not Found / inaccessible |
-
-**Last updated:** December 22, 2026 at 4:46 AM UTC
-**Last checked:** December 22, 2026 at 4:46 AM UTC
+**Last updated:** December 24, 2026 at 3:59 AM UTC
+**Last checked:** December 24, 2026 at 3:59 AM UTC
 <!-- ARCHIVE-BOT:REPORT:END -->
 
 ## Understanding the Results
